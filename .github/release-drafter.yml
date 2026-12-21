@@ -1,4 +1,4 @@
-# Release Drafter configuration (v7 schema) — single source for
+# Release Drafter configuration (v8 schema) — single source for
 # release notes, the suggested next version, and PR auto-labelling.
 #
 # - .github/workflows/tag.yml keeps a draft release up to date on every
@@ -14,7 +14,7 @@
 name-template: "v$RESOLVED_VERSION"
 tag-template: "v$RESOLVED_VERSION"
 
-change-template: "- $TITLE (#$NUMBER) $AUTHORS"
+change-template: "- $CHANGE_TITLE ($CHANGE_REFERENCE) $CHANGE_AUTHORS"
 change-title-escapes: '\<*_&' # stop titles being read as Markdown/HTML
 
 replacers:
